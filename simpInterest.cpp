@@ -56,8 +56,8 @@ int main() {
                 rateAsFloat = std::stof(rateAsStr);
 
                 // Check if all user inputs are positive numbers
-                if (principalAsFloat != 0 ||
-                    timeAsFloat != 0 ||
+                if (principalAsFloat != 0 &&
+                    timeAsFloat != 0 &&
                     rateAsFloat != 0) {
                     // check if the user inputs are positive numbers
                     if (principalAsFloat > 0 &&
